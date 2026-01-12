@@ -1,0 +1,117 @@
+{
+  "id": "cli-004",
+  "dadosCliente": {
+    "id": "cli-004",
+    "nome": "Sítio Verde Ltda",
+    "grupoEconomico": {
+      "id": "ge-300",
+      "nome": "Sítios Verde",
+      "areaTotalPlantioHa": 95,
+      "clientesDoGrupo": [{ "id": "cli-004", "nome": "Sítio Verde Ltda" }]
+    },
+    "grupoCompra": { "possuiGrupoCompra": false, "nomeGrupoCompra": "" },
+    "situacaoPorProduto": [
+      { "produto": "Inseticida Y", "situacao": "nao_visitado" },
+      { "produto": "Semente Soja RR", "situacao": "visitado" }
+    ],
+    "ultimasInteracoesGrupoEconomico": [
+      {
+        "data": "2024-11-20",
+        "categoria": "Visita Comercial",
+        "produto": "Inseticida Y",
+        "responsavel": "Mariana Lopes",
+        "descricaoConclusao": "Solicitou amostra para avaliação em 10 ha."
+      }
+    ]
+  },
+  "protegeSoja": {
+    "cadastrouUltimos5anos": false,
+    "resumoAnual": [
+      {
+        "ano": 2021,
+        "areaTotalHa": 20,
+        "areaTotalRiscoAno": 2,
+        "areaHaConfirmadaAno": 2
+      },
+      {
+        "ano": 2022,
+        "areaTotalHa": 25,
+        "areaTotalRiscoAno": 2.5,
+        "areaHaConfirmadaAno": 2.5
+      },
+      {
+        "ano": 2023,
+        "areaTotalHa": 30,
+        "areaTotalRiscoAno": 3,
+        "areaHaConfirmadaAno": 3
+      },
+      {
+        "ano": 2024,
+        "areaTotalHa": 35,
+        "areaTotalRiscoAno": 3.5,
+        "areaHaConfirmadaAno": 3.5
+      },
+      {
+        "ano": 2025,
+        "areaTotalHa": 40,
+        "areaTotalRiscoAno": 4,
+        "areaHaConfirmadaAno": 4
+      }
+    ]
+  },
+  "eventosAtto": {
+    "attoTour": {
+      "participou": false,
+      "data": "2024-10-05",
+      "recebidoPor": "Sítio Verde"
+    },
+    "eventoAlpha": {
+      "participou": false,
+      "nomeEvento": "ATTO Alpha 2024",
+      "data": "2025-10-10",
+      "convidado": false,
+      "aceitou": false
+    }
+  },
+  "financeiro": {
+    "ultimaParcelaVencidaNaoPaga": null,
+    "proximoParcela": {
+      "numeroPedido": 203043,
+      "familiaProduto": "SOJA",
+      "valor": 3200,
+      "dataVencimento": "2026-04-01"
+    }
+  },
+  "dadosUltimaCompra": {
+    "dataCompra": "2025-06-10",
+    "anoSafraComercial": "2025/2026",
+    "areaTotalCompraHa": 40,
+    "itensComprados": [
+      {
+        "familiaProduto": "SOJA",
+        "produto": "Semente Soja RR",
+        "areaHa": 40,
+        "sistemaPlantha": {
+          "plantasPorMetro": 10,
+          "plantasAdicionais": 0,
+          "arremate": false,
+          "espacamentoCm": 45
+        },
+        "tratamento": "TSF 15",
+        "descontoUtilizadoPercentual": 0,
+        "custoPorHa": 540,
+        "pontualidade": { "tevePontualidade": true, "percentual": 1 }
+      }
+    ],
+    "mediaCustoGeralPorHa": 540,
+    "areaCompradaPorFamiliaUltimos5Anos": [
+      { "ano": 2021, "soja": 10, "defensivos": 5 },
+      { "ano": 2022, "soja": 15, "defensivos": 5 },
+      { "ano": 2023, "soja": 20, "defensivos": 8 },
+      { "ano": 2024, "soja": 30, "defensivos": 10 },
+      { "ano": 2025, "soja": 40, "defensivos": 12 }
+    ]
+  },
+  "dadosReclamacoes": { "ultConfirmadas": [] },
+  "trabalhosDMSoja": { "possuiTrabalhoDM": false, "historico": [] }
+}

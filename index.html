@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minuto de Ouro</title>
+
+  <style>
+    :root {
+      --primary: #1e7f43;
+      --danger: #c62828;
+      --warning: #f9a825;
+      --bg: #f5f7f8;
+      --card: #ffffff;
+      --text: #333333;
+      --muted: #666666;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .header {
+      margin-bottom: 16px;
+    }
+
+    .header h1 {
+      font-size: 20px;
+      margin: 0 0 4px;
+    }
+
+    .header span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .card h2 {
+      font-size: 15px;
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+
+    ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    li {
+      font-size: 14px;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .alert {
+      background: #fdecea;
+      border-left: 4px solid var(--danger);
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .warning {
+      background: #fff8e1;
+      border-left: 4px solid var(--warning);
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Minuto de Ouro</h1>
+      <span>Cliente: Eliel • Grupo Agro Matos</span>
+    </div>
+
+    <!-- Identificação -->
+    <div class="card">
+      <h2>Identificação do Cliente</h2>
+      <ul>
+        <li>Grupo Econômico: Grupo Agro Matos</li>
+        <li>Área total do grupo: 1.250 ha</li>
+        <li>Grupo de compra: Cooperativa Central Agro MT</li>
+      </ul>
+    </div>
+
+    <!-- Contexto Produtivo -->
+    <div class="card">
+      <h2>Contexto Produtivo</h2>
+      <ul>
+        <li>Protege Soja ativo nos últimos 5 anos</li>
+        <li>Área de plantio variando entre 150 e 450 ha</li>
+        <li>Última safra: 420 ha (2025/2026)</li>
+        <li>Trabalhos DM Soja nas safras 23/24 e 24/25</li>
+      </ul>
+    </div>
+
+    <!-- Histórico -->
+    <div class="card">
+      <h2>Histórico de Relacionamento</h2>
+      <ul>
+        <li>Visita técnica em 05/01/2025 – Carlos Silva</li>
+        <li>Negociação de NPK conduzida por Ana Paula</li>
+        <li>Pós-venda positivo em defensivos</li>
+      </ul>
+    </div>
+
+    <!-- Notas de Campo -->
+    <div class="card">
+      <h2>Notas de Campo Relevantes</h2>
+      <ul>
+        <li>Carlos Silva: fechamento parcial de Soja RR</li>
+        <li>Ana Paula: NPK aguardando aprovação do grupo</li>
+        <li>Mariana Lopes: Inseticida Y – material técnico solicitado</li>
+      </ul>
+    </div>
+
+    <!-- Alertas -->
+    <div class="card">
+      <h2>Oportunidades e Alertas</h2>
+
+      <div class="alert">
+        <strong>ALERTA FINANCEIRO:</strong><br />
+        Parcela vencida não paga em 12/12/2025
+      </div>
+
+      <div class="warning">
+        Próxima parcela vence em 10/01/2026 – Pedido 203040 (SOJA)
+      </div>
+
+      <ul>
+        <li>Produto em negociação: Fertilizante NPK 20-05-20</li>
+        <li>Produto não visitado: Inseticida Y</li>
+      </ul>
+    </div>
+
+    <!-- Insights Técnicos -->
+    <div class="card">
+      <h2>Insights Técnicos</h2>
+      <ul>
+        <li>Soja RR com ganho médio de 4 sc/ha em LL</li>
+        <li>Maior vigor inicial vs concorrentes</li>
+        <li>Sistema de plantio bem definido</li>
+        <li>Reclamações resolvidas com boa avaliação</li>
+      </ul>
+    </div>
+
+    <!-- Plano de Ação -->
+    <div class="card">
+      <h2>Plano de Ação Sugerido</h2>
+      <ul>
+        <li>Alinhar situação financeira antes de novas vendas</li>
+        <li>Avançar negociação do NPK com grupo de compra</li>
+        <li>Reforçar resultados dos LLs de Soja RR</li>
+        <li>Retornar material técnico do Inseticida Y</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      Gerado automaticamente • ATTO Sementes
+    </div>
+
+  </div>
+</body>
+
+</html>

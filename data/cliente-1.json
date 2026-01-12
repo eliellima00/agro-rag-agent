@@ -1,0 +1,271 @@
+{
+  "id": "cli-001",
+  "dadosCliente": {
+    "id": "cli-001",
+    "nome": "Eliel",
+    "grupoEconomico": {
+      "id": "ge-100",
+      "nome": "Grupo Agro Matos",
+      "areaTotalPlantioHa": 1250,
+      "clientesDoGrupo": [
+        {
+          "id": "cli-001",
+          "nome": "Eliel"
+        },
+        {
+          "id": "cli-002",
+          "nome": "Fazenda Boa Vista"
+        },
+        {
+          "id": "cli-003",
+          "nome": "Agropecuária Matos Sul"
+        }
+      ]
+    },
+    "grupoCompra": {
+      "possuiGrupoCompra": true,
+      "nomeGrupoCompra": "Cooperativa Central Agro MT"
+    },
+    "situacaoPorProduto": [
+      {
+        "produto": "Fertilizante NPK 20-05-20",
+        "situacao": "negociacao"
+      },
+      {
+        "produto": "Defensivo Herbicida X",
+        "situacao": "visitado"
+      },
+      {
+        "produto": "Semente Soja RR",
+        "situacao": "positivado"
+      },
+      {
+        "produto": "Inseticida Y",
+        "situacao": "nao_visitado"
+      }
+    ],
+    "ultimasInteracoesGrupoEconomico": [
+      {
+        "data": "2025-01-05",
+        "categoria": "Visita Técnica",
+        "produto": "Semente Soja RR",
+        "responsavel": "Carlos Silva",
+        "descricaoConclusao": "Cliente confirmou interesse e fechou pedido parcial para safra 25/26."
+      },
+      {
+        "data": "2024-12-18",
+        "categoria": "Negociação",
+        "produto": "Fertilizante NPK 20-05-20",
+        "responsavel": "Ana Paula",
+        "descricaoConclusao": "Negociação em andamento, aguardando aprovação do grupo de compra."
+      },
+      {
+        "data": "2024-12-02",
+        "categoria": "Pós-venda",
+        "produto": "Defensivo Herbicida X",
+        "responsavel": "Carlos Silva",
+        "descricaoConclusao": "Aplicação realizada com bons resultados, sem reclamações."
+      },
+      {
+        "data": "2024-11-20",
+        "categoria": "Visita Comercial",
+        "produto": "Inseticida Y",
+        "responsavel": "Mariana Lopes",
+        "descricaoConclusao": "Produto apresentado, cliente solicitou material técnico."
+      },
+      {
+        "data": "2024-11-01",
+        "categoria": "Relacionamento",
+        "produto": "Geral",
+        "responsavel": "Equipe Comercial",
+        "descricaoConclusao": "Reunião estratégica com o grupo econômico para planejamento da safra."
+      }
+    ]
+  },
+  "protegeSoja": {
+    "cadastrouUltimos5anos": true,
+    "resumoAnual": [
+      {
+        "ano": 2020,
+        "areaTotalHa": 323,
+        "areaTotalRiscoAno": 23.5,
+        "areaHaConfirmadaAno": 20.02
+      },
+      {
+        "ano": 2021,
+        "areaTotalHa": 420,
+        "areaTotalRiscoAno": 41.2,
+        "areaHaConfirmadaAno": 40
+      },
+      {
+        "ano": 2022,
+        "areaTotalHa": 200,
+        "areaTotalRiscoAno": 26.2,
+        "areaHaConfirmadaAno": 22.2
+      },
+      {
+        "ano": 2023,
+        "areaTotalHa": 150,
+        "areaTotalRiscoAno": 32.52,
+        "areaHaConfirmadaAno": 32.52
+      },
+      {
+        "ano": 2024,
+        "areaTotalHa": 450,
+        "areaTotalRiscoAno": 20.1,
+        "areaHaConfirmadaAno": 20
+      }
+    ]
+  },
+  "eventosAtto": {
+    "attoTour": {
+      "participou": false,
+      "data": "2024-12-18",
+      "recebidoPor": "Eliel"
+    },
+    "eventoAlpha": {
+      "participou": false,
+      "nomeEvento": "ATTO Alpha 2024",
+      "data": "2025-10-10",
+      "convidado": true,
+      "aceitou": true
+    }
+  },
+  "financeiro": {
+    "ultimaParcelaVencidaNaoPaga": "2025-12-12",
+    "proximoParcela": {
+      "numeroPedido": 203040,
+      "familiaProduto": "SOJA",
+      "valor": 45000,
+      "dataVencimento": "2026-01-10"
+    }
+  },
+  "dadosUltimaCompra": {
+    "dataCompra": "2025-09-15",
+    "anoSafraComercial": "2025/2026",
+    "areaTotalCompraHa": 420,
+    "itensComprados": [
+      {
+        "familiaProduto": "SOJA",
+        "produto": "Semente Soja RR",
+        "areaHa": 300,
+        "sistemaPlantha": {
+          "plantasPorMetro": 12,
+          "plantasAdicionais": 1,
+          "arremate": true,
+          "espacamentoCm": 45
+        },
+        "tratamento": "TSF 20",
+        "descontoUtilizadoPercentual": 5,
+        "custoPorHa": 520,
+        "pontualidade": {
+          "tevePontualidade": true,
+          "percentual": 3
+        }
+      },
+      {
+        "familiaProduto": "DEFENSIVOS",
+        "produto": "Fungicida Z",
+        "areaHa": 120,
+        "sistemaPlantha": null,
+        "tratamento": "TSF 22",
+        "descontoUtilizadoPercentual": 2,
+        "custoPorHa": 210,
+        "pontualidade": {
+          "tevePontualidade": false,
+          "percentual": 0
+        }
+      }
+    ],
+    "mediaCustoGeralPorHa": 398,
+    "areaCompradaPorFamiliaUltimos5Anos": [
+      {
+        "ano": 2021,
+        "soja": 380,
+        "defensivos": 250
+      },
+      {
+        "ano": 2022,
+        "soja": 200,
+        "defensivos": 180
+      },
+      {
+        "ano": 2023,
+        "soja": 150,
+        "defensivos": 150
+      },
+      {
+        "ano": 2024,
+        "soja": 450,
+        "defensivos": 300
+      },
+      {
+        "ano": 2025,
+        "soja": 300,
+        "defensivos": 120
+      }
+    ]
+  },
+
+  "dadosReclamacoes": {
+    "ultConfirmadas": [
+      {
+        "dataReclamacao": "2025-02-10",
+        "tipoMotivo": "Qualidade de semente",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Equipe Técnica",
+        "notaAvaliador": 8,
+        "notaClienteObs": "Atendimento rápido e solução satisfatória."
+      },
+      {
+        "dataReclamacao": "2024-12-05",
+        "tipoMotivo": "Atraso na entrega",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Logística",
+        "notaAvaliador": 7,
+        "notaClienteObs": "Entrega ocorreu com atraso de dois dias."
+      },
+      {
+        "dataReclamacao": "2024-09-18",
+        "tipoMotivo": "Falha de germinação",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Carlos Silva",
+        "notaAvaliador": 9,
+        "notaClienteObs": "Problema resolvido com reposição."
+      },
+      {
+        "dataReclamacao": "2024-07-02",
+        "tipoMotivo": "Informação técnica",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Equipe Técnica",
+        "notaAvaliador": 10,
+        "notaClienteObs": "Suporte técnico excelente."
+      },
+      {
+        "dataReclamacao": "2024-05-20",
+        "tipoMotivo": "Embalagem danificada",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Backoffice",
+        "notaAvaliador": 8,
+        "notaClienteObs": "Troca realizada sem burocracia."
+      }
+    ]
+  },
+  "trabalhosDMSoja": {
+    "possuiTrabalhoDM": true,
+    "historico": [
+      {
+        "anoComercial": "2023/2024",
+        "tipoLL": "LL Demonstrativo",
+        "confronto": "Soja RR x Concorrente A",
+        "resultado": "Soja RR apresentou ganho médio de 4 sc/ha"
+      },
+      {
+        "anoComercial": "2024/2025",
+        "tipoLL": "LL Comparativo",
+        "confronto": "Soja RR x Concorrente B",
+        "resultado": "Maior vigor inicial e uniformidade de estande"
+      }
+    ]
+  }
+}

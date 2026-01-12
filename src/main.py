@@ -1,25 +1,46 @@
 import json 
 from processors.markdown_gen import to_markdown
 from processors.embedder import update_handbook
-from agents.writer import generate_minuta
+from agents.writer import generate_minuto
 from dotenv import load_dotenv
+import os
 load_dotenv()
 
+def validate_envs():
+    """Verifica se todas as variáveis necessárias estão presentes no .env"""
+    required_env_vars = [
+        "CHROMA_CLOUD_API_KEY",
+        "CHROMA_TENANT",
+        "CHROMA_DATABASE",
+        "OPENAI_API_KEY",
+    ]
+    
+    missing_vars = [var for var in required_env_vars if not os.getenv(var)]
+    
+    if missing_vars:
+        raise EnvironmentError(
+            f"❌ Erro: As seguintes variáveis de ambiente estão faltando no arquivo .env: {', '.join(missing_vars)}"
+        )
+    print("✅ Variáveis de ambiente validadas com sucesso.")
+
 def ingestao_inicial():
-  with open('data/clientes.json', 'r', encoding='utf-8') as f:
+  with open('data/cliente-4.json', 'r', encoding='utf-8') as f:
     data = json.load(f)
 
-  for cliente in data['clientes']:
-        print(f"🔄 Processando Handbook: {cliente['nome']}...")
-        md_text = to_markdown(cliente)
-        update_handbook(cliente['id'], md_text)
+    clienteId = data['id']
+    nomeCliente = data['dadosCliente']['nome']
+    
+    print(f"🔄 Processando Handbook: {nomeCliente}...")
+
+    md_text = to_markdown(data)
+
+    update_handbook(clienteId, md_text)
 
 if __name__ == "__main__":
-    # 1. Popular o banco (Rodar sempre que o JSON atualizar)
     #ingestao_inicial()
+    validate_envs()
     
-    # 2. Simular o CTV pedindo a minuta do Eliel
-    print("\n--- GERANDO MINUTA DE OURO ---")
+    print("\n--- GERANDO minuto DE OURO ---")
     id_alvo = "cli-001" 
-    minuta = generate_minuta(id_alvo)
-    print(minuta)
+    minuto = generate_minuto(id_alvo)
+    print(minuto)

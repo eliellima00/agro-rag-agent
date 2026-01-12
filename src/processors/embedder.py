@@ -5,16 +5,17 @@ import chromadb
 from langchain_openai import OpenAIEmbeddings
 from dotenv import load_dotenv
 load_dotenv()
+import os
 
 chroma_client  = chromadb.CloudClient(
-  api_key='ck-DWLznDrDaomsTgzNru2DeyG6yrkiyKk1ZaBXYZ4efD9s',
-  tenant='2e1877ad-987a-4121-a2cf-8e7d81665cdb',
-  database='minuta_ouro'
+    api_key=os.getenv("CHROMA_API_KEY"),
+    tenant=os.getenv("CHROMA_TENANT"),
+    database=os.getenv("CHROMA_DATABASE"),
 )
 
 embedding_model = OpenAIEmbeddings(model='text-embedding-3-small')
 
-collection = chroma_client.get_or_create_collection(name="handbook_minuta_ouro")
+collection = chroma_client.get_or_create_collection(name="minuto_ouro")
 
 def update_handbook(client_id, markdown_text):
   """

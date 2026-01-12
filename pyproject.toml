@@ -1,5 +1,5 @@
 [project]
-name = "minuta-ouro"
+name = "minuto-ouro"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,6 +8,7 @@ dependencies = [
     "dotenv>=0.9.9",
     "langchain>=1.2.3",
     "langchain-chroma>=1.1.0",
+    "langchain-google-genai>=4.1.3",
     "langchain-openai>=1.1.7",
     "langchain-text-splitters>=1.1.0",
 ]

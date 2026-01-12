@@ -1,0 +1,131 @@
+{
+  "id": "cli-002",
+  "dadosCliente": {
+    "id": "cli-002",
+    "nome": "Fazenda Boa Vista",
+    "grupoEconomico": {
+      "id": "ge-200",
+      "nome": "Boa Vista Agro",
+      "areaTotalPlantioHa": 800,
+      "clientesDoGrupo": [
+        { "id": "cli-002", "nome": "Fazenda Boa Vista" },
+        { "id": "cli-005", "nome": "Fazenda Nova" }
+      ]
+    },
+    "grupoCompra": { "possuiGrupoCompra": false, "nomeGrupoCompra": "" },
+    "situacaoPorProduto": [
+      { "produto": "Semente Soja RR", "situacao": "negociacao" },
+      { "produto": "Fertilizante NPK 20-05-20", "situacao": "nao_visitado" }
+    ],
+    "ultimasInteracoesGrupoEconomico": [
+      {
+        "data": "2025-01-10",
+        "categoria": "Visita Comercial",
+        "produto": "Semente Soja RR",
+        "responsavel": "Paulo Costa",
+        "descricaoConclusao": "Cliente pediu proposta para 200 ha; enviar até 2025-01-20."
+      }
+    ]
+  },
+  "protegeSoja": {
+    "cadastrouUltimos5anos": false,
+    "resumoAnual": [
+      {
+        "ano": 2021,
+        "areaTotalHa": 150,
+        "areaTotalRiscoAno": 10,
+        "areaHaConfirmadaAno": 10
+      },
+      {
+        "ano": 2022,
+        "areaTotalHa": 200,
+        "areaTotalRiscoAno": 12,
+        "areaHaConfirmadaAno": 12
+      },
+      {
+        "ano": 2023,
+        "areaTotalHa": 220,
+        "areaTotalRiscoAno": 15,
+        "areaHaConfirmadaAno": 15
+      },
+      {
+        "ano": 2024,
+        "areaTotalHa": 180,
+        "areaTotalRiscoAno": 9,
+        "areaHaConfirmadaAno": 9
+      },
+      {
+        "ano": 2025,
+        "areaTotalHa": 160,
+        "areaTotalRiscoAno": 8,
+        "areaHaConfirmadaAno": 8
+      }
+    ]
+  },
+  "eventosAtto": {
+    "attoTour": {
+      "participou": true,
+      "data": "2024-11-12",
+      "recebidoPor": "Equipe BV"
+    },
+    "eventoAlpha": {
+      "participou": false,
+      "nomeEvento": "ATTO Alpha 2024",
+      "data": "2025-10-10",
+      "convidado": true,
+      "aceitou": false
+    }
+  },
+  "financeiro": {
+    "ultimaParcelaVencidaNaoPaga": null,
+    "proximoParcela": {
+      "numeroPedido": 203041,
+      "familiaProduto": "SOJA",
+      "valor": 25000,
+      "dataVencimento": "2026-02-05"
+    }
+  },
+  "dadosUltimaCompra": {
+    "dataCompra": "2025-08-20",
+    "anoSafraComercial": "2025/2026",
+    "areaTotalCompraHa": 160,
+    "itensComprados": [
+      {
+        "familiaProduto": "SOJA",
+        "produto": "Semente Soja RR",
+        "areaHa": 160,
+        "sistemaPlantha": {
+          "plantasPorMetro": 11,
+          "plantasAdicionais": 0,
+          "arremate": false,
+          "espacamentoCm": 45
+        },
+        "tratamento": "TSF 18",
+        "descontoUtilizadoPercentual": 3,
+        "custoPorHa": 510,
+        "pontualidade": { "tevePontualidade": true, "percentual": 5 }
+      }
+    ],
+    "mediaCustoGeralPorHa": 510,
+    "areaCompradaPorFamiliaUltimos5Anos": [
+      { "ano": 2021, "soja": 120, "defensivos": 40 },
+      { "ano": 2022, "soja": 150, "defensivos": 50 },
+      { "ano": 2023, "soja": 180, "defensivos": 60 },
+      { "ano": 2024, "soja": 200, "defensivos": 80 },
+      { "ano": 2025, "soja": 160, "defensivos": 40 }
+    ]
+  },
+  "dadosReclamacoes": {
+    "ultConfirmadas": [
+      {
+        "dataReclamacao": "2024-10-05",
+        "tipoMotivo": "Embalagem danificada",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Backoffice",
+        "notaAvaliador": 7,
+        "notaClienteObs": "Trocado sem custo."
+      }
+    ]
+  },
+  "trabalhosDMSoja": { "possuiTrabalhoDM": false, "historico": [] }
+}

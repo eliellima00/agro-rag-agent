@@ -1,0 +1,140 @@
+{
+  "id": "cli-003",
+  "dadosCliente": {
+    "id": "cli-003",
+    "nome": "Agropecuária Matos Sul",
+    "grupoEconomico": {
+      "id": "ge-100",
+      "nome": "Grupo Agro Matos",
+      "areaTotalPlantioHa": 1250,
+      "clientesDoGrupo": [
+        { "id": "cli-001", "nome": "Eliel" },
+        { "id": "cli-002", "nome": "Fazenda Boa Vista" },
+        { "id": "cli-003", "nome": "Agropecuária Matos Sul" }
+      ]
+    },
+    "grupoCompra": {
+      "possuiGrupoCompra": true,
+      "nomeGrupoCompra": "Cooperativa Central Agro MT"
+    },
+    "situacaoPorProduto": [
+      { "produto": "Defensivo Herbicida X", "situacao": "visitado" },
+      { "produto": "Inseticida Y", "situacao": "nao_visitado" }
+    ],
+    "ultimasInteracoesGrupoEconomico": [
+      {
+        "data": "2024-12-02",
+        "categoria": "Pós-venda",
+        "produto": "Defensivo Herbicida X",
+        "responsavel": "Carlos Silva",
+        "descricaoConclusao": "Aplicação finalizada; acompanhamento programado para 2025-02."
+      }
+    ]
+  },
+  "protegeSoja": {
+    "cadastrouUltimos5anos": true,
+    "resumoAnual": [
+      {
+        "ano": 2021,
+        "areaTotalHa": 200,
+        "areaTotalRiscoAno": 20,
+        "areaHaConfirmadaAno": 20
+      },
+      {
+        "ano": 2022,
+        "areaTotalHa": 180,
+        "areaTotalRiscoAno": 18,
+        "areaHaConfirmadaAno": 18
+      },
+      {
+        "ano": 2023,
+        "areaTotalHa": 150,
+        "areaTotalRiscoAno": 12,
+        "areaHaConfirmadaAno": 12
+      },
+      {
+        "ano": 2024,
+        "areaTotalHa": 190,
+        "areaTotalRiscoAno": 15,
+        "areaHaConfirmadaAno": 15
+      },
+      {
+        "ano": 2025,
+        "areaTotalHa": 210,
+        "areaTotalRiscoAno": 16,
+        "areaHaConfirmadaAno": 16
+      }
+    ]
+  },
+  "eventosAtto": {
+    "attoTour": {
+      "participou": false,
+      "data": "2024-12-18",
+      "recebidoPor": "Matos Sul"
+    },
+    "eventoAlpha": {
+      "participou": true,
+      "nomeEvento": "ATTO Alpha 2024",
+      "data": "2025-10-10",
+      "convidado": true,
+      "aceitou": true
+    }
+  },
+  "financeiro": {
+    "ultimaParcelaVencidaNaoPaga": "2025-11-01",
+    "proximoParcela": {
+      "numeroPedido": 203042,
+      "familiaProduto": "DEFENSIVOS",
+      "valor": 12000,
+      "dataVencimento": "2026-03-15"
+    }
+  },
+  "dadosUltimaCompra": {
+    "dataCompra": "2025-07-30",
+    "anoSafraComercial": "2025/2026",
+    "areaTotalCompraHa": 210,
+    "itensComprados": [
+      {
+        "familiaProduto": "DEFENSIVOS",
+        "produto": "Fungicida Z",
+        "areaHa": 210,
+        "sistemaPlantha": null,
+        "tratamento": "TSF 22",
+        "descontoUtilizadoPercentual": 4,
+        "custoPorHa": 220,
+        "pontualidade": { "tevePontualidade": true, "percentual": 2 }
+      }
+    ],
+    "mediaCustoGeralPorHa": 220,
+    "areaCompradaPorFamiliaUltimos5Anos": [
+      { "ano": 2021, "soja": 100, "defensivos": 200 },
+      { "ano": 2022, "soja": 80, "defensivos": 160 },
+      { "ano": 2023, "soja": 60, "defensivos": 150 },
+      { "ano": 2024, "soja": 90, "defensivos": 190 },
+      { "ano": 2025, "soja": 120, "defensivos": 210 }
+    ]
+  },
+  "dadosReclamacoes": {
+    "ultConfirmadas": [
+      {
+        "dataReclamacao": "2024-09-18",
+        "tipoMotivo": "Falha de germinação",
+        "cultivarReclamada": "Soja RR",
+        "finalizadoPor": "Carlos Silva",
+        "notaAvaliador": 9,
+        "notaClienteObs": "Problema resolvido com reposição."
+      }
+    ]
+  },
+  "trabalhosDMSoja": {
+    "possuiTrabalhoDM": true,
+    "historico": [
+      {
+        "anoComercial": "2024/2025",
+        "tipoLL": "LL Comparativo",
+        "confronto": "Soja RR x Concorrente B",
+        "resultado": "Melhor uniformidade de estande"
+      }
+    ]
+  }
+}

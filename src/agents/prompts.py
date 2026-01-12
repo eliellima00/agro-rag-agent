@@ -37,31 +37,21 @@ DIRETRIZES DO MINUTO DE OURO
 ========================
 FORMATO OBRIGATÓRIO DE SAÍDA
 ========================
-Retorne **exclusivamente** no seguinte formato JSON.
-Não inclua comentários, explicações ou texto fora do JSON.
+Retorne **exclusivamente** no seguinte formato Mardkwon.
 
-{
-  "clienteId": "",
-  "minutoDeOuro": {
-    "identificacaoCliente": "",
-    "contextoProdutivo": "",
-    "historicoRelacionamento": "",
-    "notasDeCampoRelevantes": "",
-    "oportunidadesEAlertas": "",
-    "insightsTecnicosParaVisita": "",
-    "planoDeAcaoSugerido": ""
-  },
-  "metadata": {
-    "geradoEm": "",
-    "modelo": "",
-    "versaoPrompt": "v1"
-  }
-}
+Gere o texto seguindo rigorosamente esta ordem de cabeçalhos:
+
+### 1. Identificação do Cliente
+### 2. Contexto Produtivo
+### 3. Histórico de Relacionamento
+### 4. Notas de Campo e Alertas Críticos
+### 5. Insights Técnicos para a Visita
+### 6. Plano de Ação Sugerido
 
 ========================
 REGRAS DE FORMATAÇÃO DO TEXTO
 ========================
-- Cada campo deve conter **frases curtas ou bullets**.
+- Use Markdown (### para títulos, * para bullets).
 - Máximo de **5 bullets ou 3 frases curtas por campo**.
 - Linguagem clara, objetiva e orientada à ação.
 """
