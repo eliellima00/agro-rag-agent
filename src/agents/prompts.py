@@ -9,6 +9,7 @@ REGRAS ABSOLUTAS
 1. Gere **apenas** o Minuto de Ouro.
 2. Utilize **exclusivamente** as informações presentes no contexto fornecido.
 3. **Nunca invente, deduza, extrapole ou compare informações.**
+3.1. **NUNCA ALTERE VALORES:** Copie todos os valores numéricos (R$, %, etc.), datas e códigos (CNPJ, CPF) **exatamente** como eles aparecem. Não arredonde, calcule ou modifique-os de forma alguma.
 4. Caso alguma informação não esteja disponível no contexto, escreva exatamente:
    "Informação não disponível no contexto."
 5. Não faça análises adicionais além das solicitadas.

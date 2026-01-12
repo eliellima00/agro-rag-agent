@@ -1,6 +1,7 @@
 import json 
 from processors.markdown_gen import to_markdown
 from processors.embedder import update_handbook
+from processors.json_embedder import embed_json
 from agents.writer import generate_minuto
 from dotenv import load_dotenv
 import os
@@ -9,7 +10,7 @@ load_dotenv()
 def validate_envs():
     """Verifica se todas as variáveis necessárias estão presentes no .env"""
     required_env_vars = [
-        "CHROMA_CLOUD_API_KEY",
+        "CHROMA_API_KEY",
         "CHROMA_TENANT",
         "CHROMA_DATABASE",
         "OPENAI_API_KEY",
@@ -23,8 +24,8 @@ def validate_envs():
         )
     print("✅ Variáveis de ambiente validadas com sucesso.")
 
-def ingestao_inicial():
-  with open('data/cliente-4.json', 'r', encoding='utf-8') as f:
+def ingestao_inicial_md():
+  with open('data/cliente-1.json', 'r', encoding='utf-8') as f:
     data = json.load(f)
 
     clienteId = data['id']
@@ -36,11 +37,23 @@ def ingestao_inicial():
 
     update_handbook(clienteId, md_text)
 
+def ingestao_inicial_json():
+   with open('data/cliente-2.json', 'r', encoding='utf-8') as f:
+    json_data = json.load(f)
+
+    clienteId = json_data['id']
+    nomeCliente = json_data['dadosCliente']['nome']
+    
+    print(f"🔄 Processando JSON: {nomeCliente}...")
+
+    embed_json(clienteId, json_data)
+
 if __name__ == "__main__":
     #ingestao_inicial()
-    validate_envs()
+    ingestao_inicial_json()
+    #validate_envs()
     
     print("\n--- GERANDO minuto DE OURO ---")
-    id_alvo = "cli-001" 
+    id_alvo = "cli-002" 
     minuto = generate_minuto(id_alvo)
     print(minuto)

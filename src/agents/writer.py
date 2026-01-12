@@ -12,7 +12,7 @@ embedding = OpenAIEmbeddings(model='text-embedding-3-small')
 
 def generate_minuto(client_id):
   vectorstore = Chroma(
-    collection_name="minuto_ouro",
+    collection_name="minuto_ouro_json", # minuto_ouro | minuto_ouro_json
     embedding_function=embedding,
     chroma_cloud_api_key=os.getenv("CHROMA_API_KEY"),
     tenant=os.getenv("CHROMA_TENANT"),
