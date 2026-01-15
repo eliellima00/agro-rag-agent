@@ -56,6 +56,53 @@ Siga os passos abaixo para configurar e executar o projeto localmente.
       OPENAI_API_KEY="sua-chave-openai"
       ```
 
+### Rodando com Docker (Postgres + pgvector)
+
+Você pode usar o Compose para subir um Postgres com a extensão `pgvector` e a aplicação:
+
+1.  Copie o arquivo de exemplo para `.env` e ajuste as variáveis se necessário:
+
+    ```bash
+    cp .env.example .env
+    ```
+
+2.  Construa e rode os serviços:
+
+    ```bash
+    docker compose up --build
+    ```
+
+    - O serviço `db` usa a imagem `ankane/pgvector` e executa `docker/postgres/init.sql` para criar a extensão `vector`.
+    - O serviço `app` irá executar `python -u src/main.py` por padrão. Ajuste o `docker-compose.yml` se quiser outro comportamento.
+
+3.  Verifique a conexão: a variável `DATABASE_URL` no `.env` pode apontar para `postgresql+psycopg2://admin:admin@db:5432/minuto_ouro` (o host `db` é resolvido pelo Compose).
+
+Se quiser entrar no container para depuração:
+
+```bash
+docker compose exec app bash
+```
+
+### Rodando migrações (Alembic)
+
+Se você usa migrations com Alembic, rode as migrações dentro do container da aplicação:
+
+```bash
+docker compose exec app alembic upgrade head
+```
+
+### Exemplo de uso do pgvector
+
+Depois que o Postgres estiver disponível com `pgvector` habilitado, você pode criar colunas do tipo `vector` e usá-las para armazenar embeddings:
+
+```sql
+ALTER TABLE my_vectors ADD COLUMN embedding vector(1536);
+```
+
+No Python, a biblioteca `pgvector` facilita a integração com SQLAlchemy.
+
+      ```
+
 ## Uso
 
 O `src/main.py` é o ponto de entrada da aplicação.
